@@ -1,0 +1,116 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* PAGE WRAPPER */
+.page {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* HEADER */
+h1, h2 {
+  margin-bottom: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* INPUTS & TEXTAREA */
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+textarea {
+  height: 90px;
+  resize: none;
+}
+
+/* BUTTONS */
+button, .btn-link {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button {
+  background: #3b82f6;
+  color: white;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+.btn-danger {
+  background: #ef4444;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+}
+
+/* NAV BUTTON */
+.add-btn {
+  display: inline-block;
+  background: #10b981;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  margin-bottom: 18px;
+}
+
+/* EVENT CARD GRID */
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  transition: 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* CARD IMAGE */
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* CARD TITLE */
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+/* CARD FOOTER BUTTONS */
+.card-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
